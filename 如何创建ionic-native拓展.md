@@ -2,7 +2,7 @@
 ```
 git clone https://github.com/ionic-team/ionic-native
 
-cd ionic-native-master && npm i
+cd ionic-native && npm i
 ```
 2. 新增一个ionic-native插件拓展
 ```
